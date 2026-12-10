@@ -6,6 +6,7 @@ import { btnPrimary, btnSecondary } from "../lib/theme";
 import { getDefaultFaqs } from "../lib/yatraContent";
 import { formatCurrency, formatDate, durationLabel, nextDeparture, startingPrice, discountOriginalPrice } from "../lib/format";
 import YatraCard from "../components/yatra/YatraCard";
+import BookRideSection from "../BookRideSection";
 import HowItWorks from "../components/yatra/HowItWorks";
 import TrustBand from "../components/yatra/TrustBand";
 import SeatsLeftBadge from "../components/yatra/SeatsLeftBadge";
@@ -231,6 +232,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <BookRideSection />
 
       <div className="pr-rule site-container" />
 
